@@ -1,0 +1,1875 @@
+/*
+Theme Name: Pagina Principal
+Theme URI: https://uasd.edu.do/
+Author: Portales web UASD - Marlon Santana
+Author URI: https://uasd.edu.do/tecnologia
+Description: Plantilla para la Pagina principal de la UASD.
+Version: 1.0
+Requires at least: 4.4
+Requires PHP: 5.2.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: feconominauasd
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+*/
+@import url('style03.css');
+.flex-item {
+display: flex;
+}
+b, strong {
+    font-weight: bold !important;
+}
+
+.mas-noticias >.etiquetas{
+  display: flex;
+  justify-content: start;
+  flex-wrap: wrap;
+  padding: 20px 0px;
+}
+#menu-sobre-la-uasd li:not([class*="nav-link"]) a {
+    class: nav-link;
+}
+blockquote {
+    display: block !important;
+    margin-block-start: 1em !important;
+    margin-block-end: 1em !important;
+    /* margin-inline-start: 40px  !important; */
+    /* margin-inline-end: 40px  !important; */
+    /* color: #0077FF; */
+    font-weight: bold;
+    border-left-color: #0077FF;
+    border-left-style: solid;
+    border-left-width: 10px; /* Cambiando este valor, puedes cambiar el ancho del borde */
+    /*padding-right: 12px;  Con este padding, puedes separar el texto del borde */ 
+    padding-left: 12px;
+    font-size: 30px;
+    font-family: 'sfregular', sans-serif;
+    text-align: justify;
+}
+.background-gradiant-color.facultad-ciencias {
+background: rgb(0,186,236);
+background: linear-gradient(180deg, rgba(0,186,236,0) 0%, rgba(0,186,236,0.2) 60%, rgba(0,186,236,1) 100%);
+}
+.background-gradiant-color.facultad-humanidades {
+background: rgb(123,86,164);
+background: linear-gradient(180deg, rgba(123,86,164,0) 0%, rgba(123,86,164,0.2) 40%, rgba(123,86,164,1) 100%);
+}
+.background-gradiant-color.facultad-economia {
+background: rgb(244,123,32);
+background: linear-gradient(180deg, rgba(244,123,32,0) 0%, rgba(244,123,32,0.2) 60%, rgba(244,123,32,1) 100%);
+}
+.background-gradiant-color.facultad-ingenieria {
+background: rgb(47,91,167);
+background: linear-gradient(180deg, rgba(47,91,167,0) 0%, rgba(47,91,167,0.2) 60%, rgba(47,91,167,1) 100%);
+}
+.background-gradiant-color.facultad-medicina {
+background: rgb(243,250,51);
+background: linear-gradient(180deg, rgba(243,250,51,0) 0%, rgba(243,250,51,0.2) 60%, rgba(243,250,51,1) 100%);
+}
+.background-gradiant-color.facultad-juridicas {
+background: rgb(255,28,7);
+background: linear-gradient(180deg, rgba(255,28,7,0) 0%, rgba(255,28,7,0.2) 60%, rgba(255,28,7,1) 100%);
+}
+.background-gradiant-color.facultad-agronomia {
+background: rgb(0,166,81);
+background: linear-gradient(180deg, rgba(0,166,81,0) 0%, rgba(0,166,81,0.2) 60%, rgba(0,166,81,1) 100%);
+}
+.background-gradiant-color.facultad-artes {
+background: rgb(179,142,5);
+background: linear-gradient(180deg, rgba(179,142,5,0) 0%, rgba(179,142,5,0.2) 60%, rgba(179,142,5,1) 100%);
+}
+.background-gradiant-color.facultad-educacion {
+background: rgb(145,20,34);
+background: linear-gradient(180deg, rgba(145,20,34,0) 0%, rgba(145,20,34,0.2) 60%, rgba(145,20,34,1) 100%);
+}
+/*
+.domain-fh .nav-pills li.active a.tab-title,
+.domain-fh .navigation-menu-facultades,
+.boton-readmore.facultad-humanidades a,
+.domain-fh h2.block-title::after,
+.quote-icon.facultad-humanidades::before,
+.readmore-egresado.facultad.facultad-humanidades a,
+.descripcion-egresado.facultad.facultad-humanidades::before,
+.facultad-humanidades {
+background-color: #7B56A4;
+}
+
+.domain-fc .nav-pills li.active a.tab-title,
+.domain-fc .navigation-menu-facultades,
+.boton-readmore.facultad-ciencias a,
+.domain-fc h2.block-title::after,
+.quote-icon.facultad-ciencias::before,
+.readmore-egresado.facultad.facultad-ciencias a,
+.descripcion-egresado.facultad.facultad-ciencias::before,
+.facultad-ciencias {
+background-color: #00BAEC;
+}
+.domain-fces .nav-pills li.active a.tab-title,
+.domain-fces .navigation-menu-facultades,
+.boton-readmore.facultad-economia a,
+.domain-fces h2.block-title::after,
+.quote-icon.facultad-economia::before,
+.readmore-egresado.facultad.facultad-economia a,
+.descripcion-egresado.facultad.facultad-economia::before,
+.facultad-economia {
+background-color: #F47B20;
+}
+.domain-fcjp .nav-pills li.active a.tab-title,
+.domain-fcjp .navigation-menu-facultades,
+.boton-readmore.facultad-juridicas a,
+.domain-fcjp h2.block-title::after,
+.quote-icon.facultad-juridicas::before,
+.readmore-egresado.facultad.facultad-juridicas a,
+.descripcion-egresado.facultad.facultad-juridicas::before,
+.facultad-juridicas {
+background-color: #FF1C07;
+}
+.domain-fia .nav-pills li.active a.tab-title,
+.domain-fia .navigation-menu-facultades,
+.boton-readmore.facultad-ingenieria a,
+.domain-fia h2.block-title::after,
+.quote-icon.facultad-ingenieria::before,
+.readmore-egresado.facultad.facultad-ingenieria a,
+.descripcion-egresado.facultad.facultad-ingenieria::before,
+.facultad-ingenieria {
+background-color: #2F5BA7;
+}
+.domain-fcs .nav-pills li.active a.tab-title,
+.domain-fcs .navigation-menu-facultades,
+.boton-readmore.facultad-ingenieria a,
+.domain-fcs h2.block-title::after,
+.quote-icon.facultad-facultad-medicina::before,
+.readmore-egresado.facultad.facultad-medicina a,
+.descripcion-egresado.facultad.facultad-medicina::before,
+.facultad-medicina {
+background-color: #F3FA33;
+color:#333333 !important;
+}
+.domain-fcs .navigation-menu-facultades .menu--menu-facultades.nav li a {
+color:#333333 !important;
+
+}
+.domain-fcs .navigation-menu-facultades ul.menu.menu--menu-facultades.nav li a.is-active,
+.domain-fcs .navigation-menu-facultades ul.menu.menu--menu-facultades.nav li a:hover {
+background: none;
+border-bottom: 8px solid #333333;
+
+}
+.domain-fcav .nav-pills li.active a.tab-title,
+.domain-fcav .navigation-menu-facultades,
+.boton-readmore.facultad-agronomia a,
+.domain-fcav h2.block-title::after,
+.quote-icon.facultad-agronomia::before,
+.readmore-egresado.facultad.facultad-agronomia a,
+.descripcion-egresado.facultad.facultad-agronomia::before,
+.facultad-agronomia {
+background-color: #00A651;
+}
+.domain-fa .nav-pills li.active a.tab-title,
+.domain-fa .navigation-menu-facultades,
+.boton-readmore.facultad-artes a,
+.domain-fa h2.block-title::after,
+.quote-icon.facultad-artes::before,
+.readmore-egresado.facultad.facultad-artes a,
+.descripcion-egresado.facultad.facultad-artes::before,
+.facultad-artes {
+background-color: #B38E05;
+}
+
+.domain-fe .nav-pills li.active a.tab-title,
+.domain-fe .navigation-menu-facultades,
+.boton-readmore.facultad-educacion a,
+.domain-fe h2.block-title::after,
+.quote-icon.facultad-educacion::before,
+.readmore-egresado.facultad.facultad-educacion a,
+.descripcion-egresado.facultad.facultad-educacion::before,
+.facultad-educacion {
+background-color:#911422;
+}
+*/
+
+/* GENERIC STYLES */
+.skin-default {
+position: relative;
+}
+.flex-container {
+display: flex !important;
+}
+
+
+.trjpro {
+font-family: 'trapro', sans-serif;
+}
+.sfheavy {
+font-family: 'sfheavy', sans-serif;
+}
+.sflight {
+font-family: 'sflight', sans-serif;
+}
+.sfbold {
+font-family: 'sfbold', sans-serif;
+}
+.sftext {
+font-family: 'sftext', sans-serif;
+}
+.sfmedium {
+font-family: 'sfmedium', sans-serif;
+}
+
+.p12 {
+font-size: 12px;
+}
+.p14 {
+font-size: 14px;
+line-height: 1.3em;
+}
+
+
+section.logo {
+position: relative;
+z-index: 999;
+}
+::placeholder {
+color: blue;
+text-transform: uppercase;
+}
+
+a {
+color: #0077FF;
+text-decoration: none;
+transition: color .2s ease-in-out;
+}
+a:hover {
+text-decoration: none;
+/* color: #2F5BA7;*/
+}
+p, 
+p ol li, 
+p ul li {
+line-height: 1.7em;
+}
+
+ol li {
+margin-bottom: 20px;
+}
+
+.field--label {
+text-transform: uppercase;
+margin: 32px 0 16px;
+font-size: 20px;
+}
+
+h3.subtitulo.subtitulo-escuela {
+font-family: 'sfbold';
+text-transform: uppercase;
+font-size: 18px;
+text-align: center;
+min-height: 30px;
+}
+
+.button.secondary-button {
+width: auto;
+margin: 20px auto;
+text-align: center;
+display: block;
+}
+
+
+.button.secondary-button a {
+padding: 14px 32px;
+border: 2px solid #596E8A;
+color: #596E8A;
+font-size: 12px;
+font-weight: bold;
+font-family: 'sfheavy';
+border-radius: 30px;
+background: white;
+transition: all .3s ease-in-out;
+}
+.button.secondary-button a:hover {
+background: #596E8A ;
+color: white;
+}
+.escuela-item {
+margin-bottom: 72px;
+min-height: 120px;
+}
+
+.paragraph.paragraph--type--redes-sociales.paragraph--view-mode--default .field a {
+width: 44px;
+float: left;
+height: 44px;
+text-indent: -555px;
+overflow: hidden;
+margin-right: 20px;
+transition: all .3s ease-in-out;
+}
+.field--name-field-instagram a {
+background: url("../images/instagram_icon.png");
+}
+
+.field--name-field-facebook a {
+background: url("../images/facebook_icon.png");
+}
+
+.field--name-field-twitter a {
+background: url("../images/twitter_icon.png");
+}
+
+.paragraph.paragraph--type--redes-sociales.paragraph--view-mode--default .field a:hover {
+filter: opacity(.5);
+}
+.container-large {
+width: 100%;
+margin: 0 auto;
+max-width: 1280px;
+}
+.container-full {
+margin: 48px 120px ;
+}
+
+.page-node-type-oferta-curricular .container-large .col-sm-9 {
+margin-left: 0;
+padding-left: 0;
+}
+
+.page-node-type-oferta-curricular .container-large .col-sm-3 {
+margin-right: 0;
+padding-right: 0;
+}
+.page-node-type-oferta-curricular h1.page-header {
+display: none;
+}
+.main-container.container-fluid.js-quickedit-main-content {
+padding: 0;
+}
+
+.breadcrumb, .breadcrumb a {
+background: none;
+font-size: 14;
+}
+.icon-oferta-grado-postgrado {
+opacity: 1;
+transition: all .3s ease-in-out;
+}
+
+.icon-oferta-grado-postgrado:hover {
+opacity: .6;
+}
+
+
+.field--name-title-text,
+h1.page-header {
+font-size: 36px;
+font-family: 'sfbold';
+color: #293340;
+margin: 48px 0;
+padding-bottom: 36px;
+border: none;
+}
+
+.quickedit-field.quickedit-editable, .quickedit-field .quickedit-editable {
+box-shadow: none;
+}
+
+h2.subtitle {
+font-family: 'sfbold', sans-serif;
+font-size: 36px;
+color: #293340;
+margin: 0 0 48px;
+}
+
+.tab-content .field {
+margin-bottom: 48px;
+}
+
+.view-oferta-acadmemica-escuela .views-row {
+display: flex;
+justify-content: space-between;
+}
+body {
+margin: 0;
+font-family: 'sftext';
+font-weight: 200;
+font-size: 16px;
+}
+
+div#toolbar-item-administration-tray {
+font-family: sans-serif;
+}
+
+/* MENU */
+.navbar-default {
+    background-color: #17499F;
+    border: none;
+    border-radius: 0;
+    margin: 0;
+}
+header#navba .navbar-default {
+    background-color: #17499F;
+    border: none;
+    border-radius: 0;
+    margin: 0;
+}
+header#navbar,
+div#navbar-collapse {
+    margin: 0;
+    padding: 0;
+}
+.main-navigation-menu {
+    position: relative;
+}
+section#block-mainnavigation-2 {
+    padding-top: 80px;
+}
+a.logo.navbar-btn.pull-left {
+    position: relative;
+    z-index: 5;
+    padding: 0 50px 0 20px;
+}
+
+
+/* SLIDE HOME */
+.flexslider {
+    border: none;
+    margin: 0;
+}
+div#flexslider-1 {
+    position: relative;
+}
+div#flexslider-1 ul {
+    margin: 0;
+    padding: 0;
+}
+div#flexslider-1 ul li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.path-frontpage section.col-sm-12 {
+    margin: 0;
+    padding: 0;
+}
+.titulo-slide-home {
+    position: absolute;
+    z-index: 4;
+    font-size: 54px;
+    width: 100%;
+    max-width: 600px;
+}
+.titulo-slide-home a {
+    color: white;
+    text-decoration: none;
+    text-shadow: 2px 2px 5px rgb(100, 100, 100);
+}
+
+h1.slideshow-titulo {
+    width: 100%;
+    max-width: 640px;
+}
+
+.slideshow-descripcion {
+    font-size: 18px;
+    color: white;
+    max-width: 620px;
+    margin: 50px 0;
+    text-shadow: 0px 3px 10px rgba(0,0,0, .5) ;
+
+}
+
+.slideshow-titulo {
+    display: inline-block;
+    color: white;
+    font-size: 36px;
+    line-height: 1.25em;
+    font-family: 'sfbold';
+    text-shadow: 0px 3px 10px rgba(0,0,0, .5) ;
+}
+
+
+.slide-home-content-wrapper {
+    position: absolute;
+    z-index: 3;
+    width: 100%;
+    padding: 50px 160px;
+    bottom: 0;
+}
+
+.back-gradiant {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 2;
+    background: rgb(23,73,159);
+    background: linear-gradient(45deg, rgba(23,73,159,1) 11%, rgba(23,73,159,0.2) 48%, rgba(23,73,159,0) 90%);
+
+}
+section#block-views-block-slideshow-home-slide-home {
+    border-bottom: 4px solid #17499F;
+}
+
+.image-slide-home {
+    position: relative;
+    z-index: 1;
+}
+
+.flex-direction-nav a {
+    width: 52px;
+    height: 52px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer
+}
+.flex-direction-nav a:before {
+    text-indent: -555px;
+    overflow: hidden;
+}
+
+a.flex-next {
+    background: url("../images/arrow-right.png");
+}  
+a.flex-prev {
+    background: url("../images/arrow-left.png");
+}
+
+.flex-direction-nav .flex-next {
+    text-indent: 200px;
+    overflow: hidden;
+}
+ol.flex-control-nav.flex-control-paging {
+    bottom: 50px;
+    z-index: 6;
+    right: 50px;
+    float: right;
+}
+
+.flex-control-nav li {
+    float: right;
+}
+.flex-control-paging li a {
+    width: 20px;
+    height: 20px;
+    color: white;
+    background: white;
+    box-shadow: none;
+    transition: all .3s ease-in-out;
+}
+.flex-control-paging li a:hover {
+    background: #0077FF;
+
+}
+.flex-control-paging li a.flex-active {
+    background: #0077FF;
+    width: 48px;
+}
+
+
+.path-frontpage .slides li {
+    overflow: hidden;
+}
+.path-frontpage .slides li img {
+    transform: scale(1);
+    transition: all 10s ease-in;
+}
+
+.path-frontpage .slides li.flex-active-slide img {
+    transform: scale(1.1);
+}
+
+
+
+/* MENU APPS HOME */
+
+
+.icon-menu img.img-responsive {
+    height: 100%;
+    max-height: 72px;
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.icon-name {
+    text-transform: uppercase;
+    margin: 20px 0 16px;
+}
+.icon-name a {
+    text-transform: uppercase;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.view-footer {
+    margin: 48px;
+    display: flex;
+    justify-content: center;
+}
+
+a.boton-big-blue, 
+.slideshow-boton a {
+    padding: 20px 60px;
+    background-color: #0077FF;
+    border-radius: 40px;
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    transition: background-color .3s ease-in-out;
+    display: inline-block;
+
+}
+
+a.boton-big-blue:hover,
+.slideshow-boton a:hover {
+    background-color: #26B3FF;
+
+}
+
+.view-icons-menu-home {
+margin: 48px auto;
+}
+/* agenda */
+.region.region-agenda {
+    display: flex;
+    background: url("../images/uasd-recortada.jpg");
+}
+
+section#block-views-block-agenda-block-1 {
+    background: rgba(0,119,255, .9);
+    width: 100%;
+    max-width: 580px;
+    padding: 76px 20px 20px 100px;
+}
+
+
+.views-slideshow-controls-top {
+    margin-right: 20px;
+    margin-right: 20px;
+    width: 60px;
+    float: left;
+}
+section#block-views-block-agenda-agenda-dia-home {
+
+    background-color: #EFF0F1;
+    width: 100%;
+    padding: 76px;
+}
+
+.block-views-blockagenda-block-1 .views_slideshow_pager_field_item {
+    padding: 20px;
+    background: #B1E4FF;
+    margin: 5px 5px 18px;
+    align-content: center;
+    border-radius: 60px;
+    line-height: 1em;
+    font-size: 20px;
+    font-weight: bold;
+    color: #26B3FF;
+    cursor: pointer;
+    display: inline-block;
+    transition: background-color .3s ease-in-out;
+}
+section.col-sm-12 {
+    margin: 0;
+    padding: 0;
+}
+
+.views-slideshow-controls-top.topcontrols {
+    float: left;
+}
+
+.block-views-blockagenda-block-1 .views_slideshow_pager_field_item.active {
+    background-color: white;
+}
+
+div#views_slideshow_cycle_main_agenda-block_1 {
+    margin-left: 90px;
+}
+
+#block-views-block-agenda-agenda-dia-home .views_slideshow_pager_field_item {
+    background: white;
+    width: 20px;
+    height: 20px;
+    margin: 5px;
+    float: left;
+    text-indent: -55px;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 6px solid #45A1FD;
+    transition: all .3s ease-in-out;
+    margin-top: 4px;
+    display: block;
+}
+
+#block-views-block-agenda-agenda-dia-home .views_slideshow_pager_field_item.active {
+    width: 32px;
+    height: 20px;
+    border: 6px solid #17499F;
+    border-radius: 12px;
+
+
+}
+.fecha-actividad {
+    font-size: 35px;
+    color: white;
+    font-weight: 100;
+    font-family: 'sflight', sans-serif;
+
+}
+
+.title-actividad {
+    color:#F5F7FB ;
+    font-size: 18px;
+    font-weight: bold;
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid white;
+}
+
+.facultad-actividad a {
+    font-size: 22px;
+    font-weight: lighter;
+    color: white;
+}
+.hora-actividad {
+    margin: 20px 0;
+    color: white;
+    font-size: 27px;
+    font-family: 'sflight', sans-serif;
+    margin: 48px 0;
+
+}
+
+.color-indicator-facultad-agenda-dia {
+    line-height: 1em;
+}
+.color-indicator-facultad-agenda-dia a {
+    padding: 8px;
+    width: auto;
+    min-width: 60px;
+    display: inline-block;
+    line-height: 1em;
+    font-size: 10px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    border-radius: 20px;
+    text-indent: -300px;        
+    transition: all  0.5s 0s ease, all 0.5s 0s ease;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.color-indicator-facultad-agenda-dia a:hover {
+    text-indent: 0;
+    opacity: 1;
+    padding: 8px 16px;
+
+}
+.hora-agenda-dia {
+    font-size: 20px;
+    font-family: 'sfmedium';
+    color: #0077FF;
+    width: auto;
+    float: left;
+    margin-right: 20px;
+}
+.item-agenda {
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #C2C2C2;
+}
+div#views_slideshow_controls_text_agenda-agenda_dia_home {
+    float: left;
+    margin-right: 60px;
+}
+
+.quote-icon.facultad {
+    background: none;
+}
+.quote-icon::before {
+    background-color: #17499F;
+}
+
+.foto-readmore {
+    position: relative;
+    overflow: hidden;
+    border-radius: 40px;
+    border: 1px solid #f2f2f2;
+}
+
+.bienvenida-foto {
+    width: 100%;
+    height: 340px;
+}
+
+.titulo-actividad-agenda-dia {
+    font-size: 24px;
+    font-family: 'sfmedium', sans-serif;
+    line-height: 1.3em;
+    color: #293340;
+    margin: 16px 0;
+    display: block;
+    clear: both;
+}
+#block-views-block-agenda-agenda-dia-home .views-slideshow-controls-bottom {
+    margin: 24px 60px 0 0;
+}
+
+h2.block-title {
+    font-family: 'sfregular', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+    font-size: 24px;
+    padding-top: 32px;
+}
+h2.block-title::after {
+    content: ' ';
+    margin-top:  32px;
+    width: 76px;
+    height: 8px;
+    background: #0077FF;
+    display: block;
+}
+
+h2.block-title-white {
+    font-family: 'sfregular', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+    font-size: 24px;
+    padding-top: 32px;
+    color: #F2F2F2;
+    /*padding-left: 20px;*/
+}
+h2.block-title-white::after {
+content: ' ';
+margin-top:  32px;
+width: 76px;
+height: 8px;
+background: #0077FF;
+display: block;
+}
+/* EGRESADOS */
+.logo-facultad-egresados-home {
+    position: absolute;
+    margin: 20px;
+}
+.view-egresados .views_slideshow_pager_field_item {
+    width: 180px;
+    height: 180px;
+    overflow: hidden;
+    float: left;
+    margin: 0 20px 0 0;
+    position: relative;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+section#block-uasd-bootstrap-views-block-egresados-block-1 h2.block-title {
+    color: rgba(255,255,255,.9);
+}
+
+
+.slide-home-egresados-content-wrapper {
+    display: flex;
+}
+.foto-egresado-readmore {
+    width: 100%;
+    margin-right: 20px;
+    min-width: 360px;
+    max-width: 360px;
+    height: 100%;
+    position: relative;
+    border-radius: 40px;
+    overflow: hidden;
+    /* box-shadow: 0px 5px 10px #0A3174; */
+    
+}
+.secondary-content {
+    clear: both;
+}
+section#block-uasd-bootstrap-views-block-egresados-block-1 img {
+    transition: all 5s linear;
+    
+}
+.view-egresados .views_slideshow_pager_field_item:hover img {
+    transform: scale(1.1);
+}
+section#block-uasd-bootstrap-views-block-egresados-block-1 {
+    background: #17499F;
+    position: relative;
+    padding: 120px;
+}
+
+.views-field-field-foto-egresado::before {
+    top: 190px;
+    transition: all .2s ease-in-out;
+    content: ' ';
+    height: 180px;
+    width: 180px;
+    position: absolute;
+    z-index: 2;
+    background: rgba(255,255,255, .7);
+}
+
+.view-egresados .views_slideshow_pager_field_item:hover .views-field-field-foto-egresado::before {
+    top: 0;
+    
+}
+section#block-uasd-bootstrap-views-block-egresados-block-1 .views-slideshow-controls-bottom {
+    position: absolute;
+    z-index: 5;
+    right: 0;
+    bottom: 0;
+
+}
+
+.view-egresados  .views-field-title {
+    position: absolute;
+    z-index: 5;
+    top: -40px;
+    width: 100%;
+    font-family: 'sfheavy';
+    text-transform: uppercase;
+    color: #707070;
+    transition: top .25s ease-in-out;
+}
+.view-egresados .views_slideshow_pager_field_item:hover .views-field-title {
+    top: 30px;
+}
+
+.view-egresados .views-field-nothing {
+    position: absolute;
+    z-index: 4;
+    bottom: -30px;
+    width: 100%;
+    font-family: 'sfheavy';
+    text-transform: uppercase;
+    color: #707070;
+    text-decoration: underline;
+    font-size: 12px;
+    transition: bottom .25s ease-in-out;
+
+}
+
+.view-egresados .views_slideshow_pager_field_item:hover .views-field-nothing{
+    bottom: 30px;
+}
+
+.views-content-nothing, 
+.views-content-title {
+    text-align: center;
+}
+
+.descripcion-egresado {
+    font-size: 24px;
+    position: relative;
+    color: rgba(255,255,255,.80);
+    font-family: 'sfheavy';
+}   
+
+.quote-icon::before {
+    content: ' ';
+    display: block;
+    width: 50px;
+    height: 32px;
+    mask: url("../images/quote_icon.svg") center center no-repeat;
+    -webkit-mask: url("../images/quote_icon.svg") center center no-repeat;
+    -webkit-mask-size: cover;
+    mask-size: cover;
+    margin-bottom: 30px;
+}
+
+
+.readmore-egresado,
+.boton-readmore {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: 5;
+
+
+}
+
+.readmore-egresado a, 
+.boton-readmore a {
+    display: block;
+    width: 72px;
+    height: 72px;
+    text-indent: -200px;
+    overflow: hidden;
+    background: #0077FF url("../images/flecha-siguiente.png") center center no-repeat;
+    border-radius: 40px 0 0 0;
+    transition: all .3s ease-in-out;
+    position: absolute;
+    z-index: 10;
+    bottom: 0;
+    right: 0;
+    filter: brightness(100%);
+}
+.readmore-egresado a:hover,
+.boton-readmore a:hover {
+    width: 96px;
+    filter: brightness(120%);
+
+    background: #0077FF url("../images/flecha-siguiente.png") center center no-repeat;
+
+}
+.foto-egresado img {
+    width: 100%;
+    transition: all .3s ease-in-out;
+}
+.readmore-egresado a:hover .foto-egresado img {
+    transform: scale(1.3 );
+}
+
+.nombre-egresado {
+    margin-top: 48px;
+    
+}
+.nombre-egresado a {
+    text-transform: uppercase;
+    color:rgba(255,255,255,.9);
+    font-size: 16px;
+    font-weight: bold;
+}
+.datos-egresado, .datos-egresado a {
+    text-transform: uppercase;
+    color: #B1E4FF;
+    font-size: 14px;
+    margin-top: 20px;
+    max-width: 400px;
+    width: 100%;
+}
+
+/* CONVENIOS */
+.convenio-row-item {
+    min-height: 220px;
+}
+
+.convenio-row-item img {
+    display: inline;
+}
+
+section#block-views-block-convenios-convenios-home-block {
+    padding: 120px;
+}
+
+section#block-views-block-convenios-convenios-home-block .view-header {
+    width: 100%;
+    max-width: 628px;
+    margin-bottom: 96px;
+}
+.imagen-convenios-front {
+    text-align: center;
+}
+.imagen-convenios-front a img {
+    opacity: .8;
+    filter: saturate(0);
+    transform: scale(1);
+    transition: all .2s ease-in-out;
+}
+.imagen-convenios-front a img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+    filter: saturate(1);
+}
+
+
+
+/* CONTACTOS */
+thead th {
+    text-transform: uppercase;
+    font-size: 20px;
+    padding: 20px 10px;
+}
+
+.table > tbody > tr > td {
+    padding: 12px;
+}
+
+.dependencia-contacto h4 {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+section#block-views-block-contactos-block-1 {
+    padding: 0 140px;
+}
+
+th#view-title-table-column, td.dependencia-contacto {
+    padding-left: 0 !important;
+}
+
+/* FACULTADES FRONT */
+
+.facultades.front-facultades img {
+    display: inline-block;
+    max-width: 100px ;
+}
+
+.front-facultades h2.subtitulo {
+    text-transform: uppercase;
+    font-size: 14px;
+    min-height: 3em;
+    line-height: 1.5em;
+    margin-bottom: 24px;
+    /* padding-left: 24px; */
+}
+
+span.gray-small-span {
+    color: #828282;
+    font-size: 14px;
+    min-height: 2.5em;
+    display: inline-block;
+}
+
+.ver-oferta  {
+    display: flex;
+    align-items: center;
+}
+
+.ver-oferta .content-oferta {
+    text-align: left;
+}
+
+.ver-oferta  a.boton-big-blue {
+    padding: 24px 48px;
+}
+
+
+
+
+/* .background-color-facultad {
+    position: absolute;
+    z-index: 0;
+    width: 84%;
+    display: block;
+    height: 90%;
+    top: 20px;
+    border-radius: 40px;
+    opacity: 0;
+    transition: all .3s ease-in-out;
+    
+} */
+.nombre-facultad {
+    padding: 0 12px;
+    text-decoration: none;
+}
+
+a.link-facultad:hover .background-color-facultad {
+    /* height: 92%;*/
+    opacity: 1;
+    top: 0;
+    color: white;
+
+}
+
+.block-views-blocklogo-home-slide-facultad-block-1 .logo-facultad {
+    margin-top: 0;
+}
+.logo-facultad {
+    margin-top: 20px;
+    transition: all .3s ease-in-out;
+}
+.front-facultades:hover .logo-facultad {
+    margin-top: 0px;
+}  
+h2.subtitulo {
+    color: #293340;
+    transition: all .3s ease-in-out;
+}
+
+.gray-small-span {
+    color:#929292;
+}
+.front-facultades:hover h2.subtitulo{
+    color: white;
+}
+
+.front-facultades:hover .gray-small-span {
+    color: white;
+    text-decoration: none;
+}
+
+.enlace-facultad {
+font-family: 'Maison Neue Bold';
+text-decoration: none;
+opacity: 0;
+margin-top: 0px;
+display: inline-block;
+transition: all .4s ease-in-out;
+color: white;
+}
+
+.front-facultades:hover .enlace-facultad {
+    color: white;
+    margin-top: 20px;
+    opacity: 1;
+    bottom: 0px;
+}
+.escuelas-carreras-facultad {
+    font-size: 14px;
+}
+.medicina:hover .nombre-facultad,
+.medicina:hover .escuelas-carreras-facultad,
+.medicina:hover .enlace-facultad {
+    color: #485A71 !important;
+
+}
+
+.content-oferta p {
+    padding-bottom: 32px;
+}
+
+/* DOCENTES FACULTAD */
+.item-docente-facultad {
+    min-height: 370px;
+}
+section#block-views-block-docente-perfil-docente-perfil {
+    margin-bottom: 96px;
+}
+
+.nav > li > a:hover, .nav > li > a:focus {
+    text-decoration: none;
+    background: none;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+/* FACETS */
+.block-facets h2.block-title::after {
+    /* content: none; */
+    margin-top: 16px;
+    width: 24px;
+    height: 4px;
+}
+.block-facets h2.block-title {
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 20px;
+    margin-right: 20px;
+    
+}
+.collapsiblock h2.block-title {
+    background: url('../images/up_arrow.png') right 50% ;
+    background-repeat: no-repeat;
+    text-decoration: none;
+    color: #293340;
+}
+.collapsiblock.collapsiblockCollapsed h2.block-title {
+    background: url('../images/down_arrow.png') right 50% ;
+    background-repeat: no-repeat;
+
+}
+
+.collapsiblock {
+    background: #E2E2E2 !important;
+    border-radius: 5px;
+
+}
+
+
+.facets-widget-checkbox ul {
+    padding: 0 12pxvoy a ;
+}
+.facets-widget-checkbox ul li.facet-item {
+    list-style-type: none;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 24px 0;
+}
+
+.view-oferta-curricular label.control-label {
+    display: block;
+}
+
+.views-exposed-form .form-item {
+    width: 100%;
+    border: 1px solid #C2C2C2;
+    max-width: 80%;
+    padding: 8px 32px 0;
+    border-radius: 10px 0 0 10px;
+}
+
+.views-exposed-form input#edit-combine {
+    width: 100%;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    padding-left: 0;
+}
+
+button#edit-submit-oferta-curricular {
+    width: 100%;
+    padding: 23px 56px;
+    border-radius: 0 10px 10px 0;
+    background: #0077FF;
+    font-family: 'sfbold';
+    text-transform: uppercase;
+    color: white;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    transition: all .3s ease-in-out;
+}
+button#edit-submit-oferta-curricular:hover {
+    background: #26B3FF;
+}
+
+.submenu-icon {
+    width: auto;
+    display: block;
+    float: left;
+    margin-right: 10px;
+}
+
+.ultimenu__flyout h2.block-title {
+    margin: 0;
+    font-size: 18px;
+    font-family: 'sfbold';
+}
+.ultimenu__flyout h2.block-title::after {
+    margin-top: 16px;
+    width: 24px;
+    height: 4px;
+}
+
+.ultimenu__flyout .region-ultimenu-main-oferta-curricular .block {
+    padding: 48px;
+}
+
+h4.submenu-item,
+h4.submenu-item a {
+    font-size: 16px;
+    display: block;
+    color: #f2f2f2 ;
+}
+h4.submenu-item a:hover {
+    color: #0077FF;
+}
+.ultimenu__region {
+    transition: all .3s ease-in-out;
+    background-color: rgba(11, 36, 79, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #f2f2f2;
+}
+
+.big-padding {
+    padding: 48px;
+}
+
+
+.cant-programas-item {
+    font-size: 12px;
+    color: gray;
+}
+
+.facultades-menu {
+    margin-bottom: 12px;
+    min-height: 60px;
+}
+
+.content-block-facultad-menu .link-facultad {
+    display: flex;
+    min-height: 72px;
+
+}
+
+.content-block-facultad-menu .link-facultad .submenu-item {
+    line-height: 1.3em;
+    margin-top: 4px;
+    color: #f2f2f2;
+    transition: all .2s ease-in-out;
+}
+.content-block-facultad-menu .link-facultad:hover .submenu-item  {
+    color: #0077FF;
+}
+
+section#block-views-block-sobre-la-uasd-submenu-block-1-2, 
+section#block-views-block-sobre-nosotros-menu-block-1,
+.region-ultimenu-main-facultades section {
+    padding: 48px !important;
+}
+
+.item-oferta-postgrado-educacion-cont {
+    min-height: 64px;
+}
+
+.detalle-oferta {
+    min-height: 280px;
+}
+
+.foto-icon-oferta {
+    position: relative;
+}
+.icon-oferta-result {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 5;
+}
+
+.foto-oferta-result img {
+    transition: all .3s ease-in-out;
+    transform: scale(1);
+    opacity: 1;
+}
+
+.foto-oferta-result img:hover {
+    transform: scale(1.2);
+    opacity: .8;
+}
+
+h4.subtitulo-oferta-result a {
+    font-size: 18px;
+    line-height: 1.5em;
+    color: #293340;
+}
+
+.view-filters.form-group {
+    margin-bottom: 48px;
+}
+
+.foto-oferta-result {
+    border-radius: 20px;
+    overflow: hidden;
+    display: block;
+    width: 100%;
+    max-width: 320px;
+}
+
+.col-sm-6.col-md-6.col-sidebar img {
+    border-radius: 20px;
+    width: 100%;
+}
+
+section#block-views-block-oferta-curricular-de-grado-y-postgrado-block-2,
+section#block-views-block-oferta-curricular-de-grado-y-postgrado-block-1 {
+    margin: 48px 0;
+}
+
+.quickedit-editable {
+    z-index: 1;
+}
+
+.icon-oferta-grado-postgrado img {
+    margin: 0 auto;
+}
+
+h3.subtitulo.subitulo-oferta-grado-postgrado {
+    text-align: center;
+}
+
+.cantidad-programas {
+    text-align: center;
+}
+
+h3.subtitulo.subitulo-oferta-grado-postgrado {
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'sfbold';
+    font-size: 18px;
+}
+h3.subtitulo.subitulo-oferta-grado-postgrado a {
+    color: #293340;
+}
+
+/* EGRESADOS FACULTAD */
+.descripcion-egresado.facultad, 
+.readmore-egresado.facultad {
+    background: none;
+}   
+.block-views-blockegresados-egresados-facultad h2.block-title {
+    color: white;
+} 
+.block-views-blockegresados-egresados-facultad {
+    background: #293340;
+    padding: 48px 120px;
+    position: relative;
+}
+
+.block-views-blockegresados-egresados-facultad .foto-egresado-readmore {
+    box-shadow: #000000;
+}
+.block-views-blockegresados-egresados-facultad .views-slideshow-controls-bottom.clearfix {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: 10;    
+}
+
+/* BLOCK HOME MENU  */
+
+.foto-menu-home-facultad {
+    position: relative;
+}
+
+.container-menus {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 5;
+    top: 0;
+    background: rgb(41,51,64);
+    background: linear-gradient(180deg, rgba(41,51,64,0) 0%, rgba(41,51,64,0.42) 60%, rgba(41,51,64,1) 100%);
+}
+.container-menus,
+.container-menus a {
+    color: white;
+    display: block;
+}
+.container-menus a:hover {
+    color: #0077FF;
+}
+h3.menu-title.sfbold.sbtitle {
+    font-size: 18px;
+    margin-bottom: 48px;
+}
+.container-menu-descripcion {
+    position: absolute;
+    bottom: 0;
+}
+.container-menus .container-full {
+    height: 100%;
+    border-bottom: 1px solid #718CB0;
+}
+
+.imagen-facultad-slide img {
+    width: 100%;
+}
+.sfbold {
+    font-family: 'sfbold', sans-serif;
+}
+
+.nombre-facultad-text{
+    width: 320px;
+    padding: 20px;
+}
+
+
+.menu-element .views-row {
+    margin: 20px 0;
+} 
+.menu-element .icon-tipo-oferta {
+    margin-right: 8px;
+}
+
+.cantidad-programas-home-facultad {
+    font-size: 12px;
+    margin-left: 24px;
+}
+
+.menu-autoridades .view-footer {
+    margin: 0;
+    display: block;
+}
+
+ul.menu.menu--menu-post-footer.nav {
+    display: flex;
+}
+/* ul.menu.menu--menu-post-footer.nav li::after {
+    content: "|";
+    position: absolute;
+    right: 0;
+} */
+
+ul.menu.menu--menu-post-footer.nav li {
+    position: relative;
+}
+ul.menu.menu--menu-post-footer.nav li a {
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #707070;
+}
+
+section#block-copyright {
+    margin: 32px 0 48px;
+    font-size: 14px;
+    line-height: 1.3em;
+}
+nav#block-menupostfooter {
+    margin-top: 48px;
+}
+section.post-footer {
+    padding: 24px;
+}
+
+section#block-views-menu-vicerrectorias-footer .view-footer {
+    margin: 0;
+    text-align: left;
+    display: block;
+}
+section#block-vicerrectorias-uasd-bootstrap-copyright {
+    margin-top: 24px;
+    font-size: 14px;
+}
+/* NOTICIAS */
+section#block-views-block-noticias-facultad-block-1 {
+    padding: 48px 120px;
+    background: #F2F2F2;
+}
+
+
+.foto-noticias-home-facultad {
+    display: block;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.foto-noticias-home-facultad img {
+    width: 100%;
+}
+
+
+.titulo-noticias-home-facultad {
+    padding: 24px;
+    width: 100%;
+}
+.titulo-noticias-home-facultad a {
+    font-size: 18px;
+    color: #293340;
+}
+
+.titulo-noticias-home-facultad a:hover {
+    color: #0077FF;
+}
+.card-noticia-home img {
+    opacity: 1;
+    transform: scale(1);
+    transition: all .3s ease-in-out;
+}
+.card-noticia-home:hover img {
+    opacity: .5;
+    transform: scale(1.1);
+}
+
+.card-noticia-home:hover a {
+    color: #0077FF;
+}
+
+.link-noticias-home {
+    padding: 0 24px;
+}
+.link-noticias-home a {
+    text-decoration: underline;
+}
+.icon-menu img {
+    opacity: 1;
+    transform: scale(1);
+    transition: all .2s ease-in-out;
+}
+.icon-menu:hover img {
+    transform: scale(1.04);
+    opacity: .5;
+}
+
+footer.footer {
+    background: #17499F;
+}
+footer .cant-programas-item {
+    color: #B1E4FF;
+}
+footer .submenu-icon {
+    margin-right: 0;
+}
+footer .submenu-icon img {
+    filter: saturate(.3);
+    transition: all .3s ease-in-out;
+}
+footer .facultades-menu-footer:hover img {
+    filter: saturate(1);
+}
+footer .view-footer {
+    margin: 0;
+    display: block;
+}
+/* footer .facultades-menu-footer {
+    margin-bottom: 12px;
+} */
+footer .content-block-facultad-menu .link-facultad {
+    min-height: 0;
+}
+footer h2.block-title {
+    font-size: 18px;
+    color: white;
+    font-family: 'sfbold', sans-serif;
+}
+
+footer h2.block-title::after {
+    width: 48px;
+}
+
+footer h3 {
+    font-family: 'sfbold';
+    color: white;
+    font-size: 18px;
+    margin: 48px 0 32px 0;
+    text-transform: uppercase;
+
+}
+footer .submenu-item {
+    margin-bottom: 20px;
+}
+footer .submenu-item a {
+    font-size: 14px;
+}
+/* AGENDA FACULTAD */
+section#block-views-block-agenda-facultades {
+    background: #293340;
+}
+
+h1.titulo-actividad-facultad {
+    color: rgba(255,255,255,.9);
+    font-size: 20px;
+    line-height: 1.5em;
+    min-height: 94px;
+}
+
+.fecha-widgets {
+    display: inline-block;
+    clear: both;
+    width: 100%;
+    padding: 0 0 24px 0;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #929292;
+}
+
+.item-agenda-facultad .fecha-actividad-facultad {
+    color: white;
+}
+.fecha-actividad-facultad {
+    padding-left: 0;
+}
+.fecha-actividad-facultad h2 {
+    color: #c2c2c2;
+    font-size: 40px;
+}
+
+h3.hora-actividad.sfbold.bluelink {
+    color:#0077FF;
+}
+
+a.atcb-link {
+    width: 26px;
+    height: 30px;
+    text-indent: -300px;
+    overflow: hidden;
+    display: inline-block;
+    background: none;
+}
+
+.atc-style-blue .atcb-list {
+    box-shadow: none;
+}
+
+.atc-style-blue .atcb-item-link, 
+.atc-style-blue .atcb-item-link:hover, 
+.atc-style-blue .atcb-item-link:active, 
+.atc-style-blue .atcb-item-link:focus {
+    font-family: 'sftext';
+    display: inline-block;
+}
+.atcb-item {
+    padding: 8px 0;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+.icon-calendar-facultad {
+    display: block;
+    float: left;
+    margin-right: 24px;
+}
+
+.id-reunion-facultad {
+    color: #c2c2c2;
+}
+
+.atc-style-blue .atcb-link, 
+.atc-style-blue .atcb-link:hover, 
+.atc-style-blue .atcb-link:active, 
+.atc-style-blue .atcb-link:focus {
+    background: url("../images/addToCalendarIcon.svg") center center no-repeat;
+    box-shadow: none;
+    margin-bottom: 20px;
+}
+
+.titulo-actividad-facultad {
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+.lugar-actividad-facultad {
+    text-transform: uppercase;
+    padding-bottom: 48px;
+    border-bottom: 1px solid #c2c2c2;
+    width: 100%;
+    display: inline-block;
+    height: 100%;
+}
+
+.logo-facultad-block {
+    padding-bottom: 48px;
+}
+
+.widgets-facultad {
+    padding-top: 48px;
+}
+
+section#block-views-block-agenda-facultades h2.block-title {
+    color: white;
+    margin: 48px 120px;
+}
+
+.field--name-field-pie-de-foto {
+    font-size: 12px;
+    margin-bottom: 48px;
+    padding: 12px 24px;
+    background: #f2f2f2;
+}
+.icon-oferta {
+    margin-right: 12px;
+}
+
+
+/* BIENVENIDA SECCION - FACULTAD - RECINTO/CENTRO */
+.bienvenida-titulo {
+    font-size: 32px;
+    color: #293340;
+    font-family: 'sfbold';
+}
+.bienvenida-texto {
+    max-width: 600px;
+}
+h5.bienvenida-nombre {
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 30px 0 5px;
+}
+
+.bienvenida-cargo, .bienvenida-facultad a {
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #7A7A7A;
+    font-weight: 600;
+}
+
+a.social-sharing-buttons__button, 
+#printlink, 
+button.btnCopy.social-sharing-buttons__button {
+    background: #0077FF;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    margin: 9px;
+    border: none;
+}
+.mensaje-bienvenida-autoridad {
+    overflow: hidden;
+    margin: 48px 0;
+}
